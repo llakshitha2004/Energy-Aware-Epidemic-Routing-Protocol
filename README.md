@@ -8,26 +8,6 @@
 
 This NS-3 module implements an energy-aware epidemic routing protocol designed for Mobile Ad-Hoc Networks (MANETs) in emergency/disaster scenarios where infrastructure is unavailable and devices operate on limited battery power.
 
----
-
-## 📋 Table of Contents
-
-- [Overview](#overview)
-- [Key Features](#key-features)
-- [Project Structure](#project-structure)
-- [Installation](#installation)
-- [Quick Start](#quick-start)
-- [Energy Phases](#energy-phases)
-- [Documentation](#documentation)
-- [Example Scenario](#example-scenario)
-- [Results & Visualization](#results--visualization)
-- [Configuration Parameters](#configuration-parameters)
-- [Troubleshooting](#troubleshooting)
-- [References](#references)
-- [Contributors](#contributors)
-
----
-
 ## 🎯 Overview
 
 ### What is Epidemic Routing?
@@ -533,9 +513,6 @@ chmod +x ns3
 
 ### Acknowledgments
 
-- **Claude (Anthropic)** - Co-development & Documentation
-  - Generated with [Claude Code](https://claude.com/claude-code)
-
 - **Mohammed J.F. Alenazi** - Original epidemic routing implementation
   - University of Kansas, ResiliNets Research Group
 
@@ -589,13 +566,6 @@ A: Yes! GPL-2.0 license. Please cite the original papers and this implementation
 
 ---
 
-## 📞 Contact & Support
-
-- **Issues:** [GitHub Issues](https://github.com/Likhith-BlueLotus/Network-Programming/issues)
-- **Pull Requests:** Welcome!
-- **Questions:** Open an issue with the `question` label
-
----
 
 ## 🎓 Educational Use
 
@@ -614,6 +584,6 @@ This project is designed for:
 
 **⭐ If you find this project useful, please star the repository! ⭐**
 
-Made with ❤️ using NS-3 and Claude Code
+Made with ❤️ using NS-3
 
 </div>
